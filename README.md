@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/Tejas-Pawar-Github-Header.png" alt="Tejas Pawar | AI and Data Science, Software Development, Founder of TJStudio" width="100%" />
+  <img src="assets/Tejas-Pawar-GitHub-Header.png" alt="Tejas Pawar | AI and Data Science, Software Development, Founder of TJStudio" width="100%" />
 </div>
 
 <h1 align="center">Hi, I'm Tejas Pawar 👋</h1>
